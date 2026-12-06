@@ -165,6 +165,12 @@ vite.config.ts                   — base '/docgen/' (контракт веб-д
 
 ---
 
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build, test and submit a change.
+
+
 ## Лицензия
 
 Проприетарная (внутренняя) — см. [LICENSE](LICENSE).
